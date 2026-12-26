@@ -1,0 +1,3 @@
+numpy>=1.24
+miniaudio>=1.59
+edge-tts>=6.1

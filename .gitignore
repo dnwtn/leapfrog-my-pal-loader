@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal captures & generated output (kept local, not committed)
+captures/
+output/
+
+# OS
+.DS_Store
+Thumbs.db
